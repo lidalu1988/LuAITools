@@ -74,6 +74,8 @@ Table format:
 ### 💻 Coding
 
 | Tool | Description | Link |
+|---|---|---|
+| [Agent QA](https://vostride.com/) | The self-improving QA agent for natural-language web and mobile tests. | [Website](https://vostride.com/) |
 |Devin|Devin is an AI software engineer that can plan, write, test, debug, review, and ship software with much less hands-on coding.|[Devin](https://devin.ai/)|
 | _Submit yours above →_ | | |
 
