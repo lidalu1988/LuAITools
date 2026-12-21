@@ -74,7 +74,9 @@ Table format:
 ### 💻 Coding
 
 | Tool | Description | Link |
+|---|---|---|
 |Devin|Devin is an AI software engineer that can plan, write, test, debug, review, and ship software with much less hands-on coding.|[Devin](https://devin.ai/)|
+| [Seele AI](https://www.seeles.ai/) | Generate game code from prompts and playtest changes in the browser. | [Website](https://www.seeles.ai/) |
 | _Submit yours above →_ | | |
 
 ### ⚡ Productivity
